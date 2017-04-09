@@ -15,3 +15,4 @@
 * Kytke virtalähde toisinpäin. Mitä tapahtuu? Miksi?
 * Kytke virtapiiriin mukaan painike/button.
 * Kytke moottorin kanssa **rinnan sininen led.**
+* Tutustu homopolaariseen sähkömoottoriin.
