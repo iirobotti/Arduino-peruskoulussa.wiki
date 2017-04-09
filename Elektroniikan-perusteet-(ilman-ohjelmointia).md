@@ -1,3 +1,5 @@
+Seuraava sisältö tutustuttaa sinut niihin yleisiin elektroniikan periaatteisiin, joiden varassa myös Arduinoa käytetään elektorniikan ohjelmoimiseksi. Arduino-kehitysalustan toimintaperiaate perustuu sähkön ohjaamiseen ohjelmoimalla. 
+
 # Led
 ## 3V jännitteellä
 * Rakenna virtapiiri 3V nappiparistolla.
@@ -19,3 +21,17 @@
 
 # Jännite (voltti) ja sähkövirta (ampeerit)
 * Mittaa yleismittarilla kuinka paljon ampeereja kuluttaa esimerkiksi sininen led ja kuinka paljon DC moottori.
+
+# Ääni
+* Rakenna vikotoriaaninen syntetisaattori
+* Rakenna "synakynä" vastuksella, ldr:llä ja potikalla
+
+# Regulaattori
+* Miten regulaattori toimii (Input, Common, Output)
+* Liitä "synakynä" ohjaamaan servoa.
+* Tutustu **PWM** käsitteeseen.
+
+# Transistori
+* Rakenna yksinkertainen BD139 transistori-kytkin kytkentä, jossa moottori käynnistyy kun 3V nappiparistolla annetaan ohjausvirta. (BD139, 1E,2C,3B)
+* Tutustu transistorin datasheettiin. http://www.circuitstoday.com/wp-content/uploads/2009/03/bd135.pdf
+
